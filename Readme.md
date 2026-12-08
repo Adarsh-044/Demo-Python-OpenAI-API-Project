@@ -4,6 +4,8 @@ Call LLMs directly from Python using Groq's free API.
 Groq is OpenAI-compatible, so the same patterns apply: `chat.completions.create()`, system messages, `temperature`, `max_tokens`, and interactive input.
 
 ---
+Leaning Source : https://roadmap.sh/projects/openai-api-python
+
 
 ## Project Structure
 
